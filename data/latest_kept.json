@@ -218,6 +218,42 @@
     ]
   },
   {
+    "title": "CaFe: Causally Faithful Conditional Traffic Scenario Generation",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2611.22855v1",
+    "published_at": "2026-11-17T14:35:52Z",
+    "published": "2026-11-17",
+    "authors": [
+      "Steven Yu Tung",
+      "Shubham Vaijanath Phoolari",
+      "Christoph Lauer",
+      "Abhinav Valada",
+      "Steven Peters"
+    ],
+    "abstract": "Language-conditioned traffic simulation enables scalable test scenarios steered by natural language. The goal is to control selected agents while surrounding traffic reacts to their observed behaviour. For example, a vehicle instructed to cut in late should cause the following vehicle to brake only when the manoeuvre becomes observable. Yet simulators can leak private instructions across agents, causing surrounding vehicles to react before the instructed behaviour becomes observable. Such premature reactions defuse desired events and alter the ensuing closed-loop scenario. Existing benchmarks measure what agents do, not what they could have known, leaving this failure unmeasured. We formalise it as intent leakage and address it through evaluation, data and modelling. Our paired intervention test holds an instructed agent's executed trajectory fixed while varying its private instruction, isolating leakage-induced changes in surrounding agents. We also construct WOMD-PACT, an automatically generated, verifiable dataset of 531,099 WOMD scenes with timed behaviour tags with reaction episodes identified through a counterfactual ghost test and grounded private instructions. Finally, we introduce CaFe, a dual-stream diffusion-forcing simulator fine-tuned in closed loop that restricts inter-agent interactions to public beliefs, preserving legitimate anticipation without leaking private intent. Our evaluation reveals that existing conditioning designs displace 23-83% of nearby uninstructed agents through private-intent leakage, even when the instructed agent's executed motion is held fixed. CaFe eliminates measurable leakage while maintaining comparable WOSAC realism (0.763), demonstrating that causal faithfulness can be enforced without sacrificing measured simulation realism.",
+    "raw_topics": [
+      "wosac",
+      "traffic simulation",
+      "closed-loop",
+      "closed loop",
+      "scenario generation",
+      "diffusion"
+    ],
+    "relevance_score": 30,
+    "quality_score": 7,
+    "keep": true,
+    "notes": [
+      "direct simulation keyword match",
+      "mentions closed-loop evaluation",
+      "quality hint: benchmark",
+      "quality hint: evaluation",
+      "quality hint: dataset",
+      "quality hint: simulator",
+      "arXiv preprint accepted by preference",
+      "matched query: all:\"WOSAC\""
+    ]
+  },
+  {
     "title": "SceneDiffuser: Efficient and Controllable Driving Simulation Initialization and Rollout",
     "source": "arxiv",
     "url": "https://arxiv.org/abs/2412.12129v1",
@@ -1010,40 +1046,6 @@
       "quality hint: benchmark",
       "quality hint: evaluation",
       "quality hint: code",
-      "arXiv preprint accepted by preference",
-      "matched query: all:\"scenario generation\" AND all:\"autonomous driving\""
-    ]
-  },
-  {
-    "title": "CrashDiffuser: VLM-Guided Collision Intent Reasoning for Fine-Grained Safety-Critical Traffic Scenario Generation",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2609.02270v1",
-    "published_at": "2026-09-02T08:18:20Z",
-    "published": "2026-09-02",
-    "authors": [
-      "Shucheng Zhang",
-      "Yuang Zhang",
-      "Bingzhang Wang",
-      "Muhammad Monjurul Karim",
-      "Kehua Chen",
-      "Yinhai Wang"
-    ],
-    "abstract": "Generating safety-critical scenarios is essential for evaluating autonomous driving systems. However, existing generators primarily focus on inducing collisions and offer limited control over where contact occurs on the target vehicle. In this paper, we study fine-grained safety-critical scenario generation, where success requires both a target collision and a specified head, rear, or side contact region. We propose CrashDiffuser, a closed-loop VLM-guided diffusion framework that decouples semantic collision reasoning from continuous trajectory synthesis through a hierarchical collision-intent interface derived from the requested target contact region. At initialization, the VLM extracts reusable scene-level context; at each replanning step, it predicts a structured action tuple describing speed change, turning behavior, and collision stage. This intent conditions a diffusion model to generate executable adversarial trajectories, while collision-guided sampling, candidate selection, and short-horizon replanning adapt generation to the target vehicle's evolving behavior. On WOMD-derived closed-loop scenarios, CrashDiffuser achieves a target-collision rate of 50.33% in a single attempt and 67.98% after three attempts, together with a contact-region control success rate of 40.05% and competitive trajectory naturalness. Component ablations further support the proposed design.",
-    "raw_topics": [
-      "closed-loop",
-      "scenario generation",
-      "diffusion",
-      "collision",
-      "autonomous driving"
-    ],
-    "relevance_score": 15,
-    "quality_score": 4,
-    "keep": true,
-    "notes": [
-      "mentions closed-loop evaluation",
-      "mentions simulation safety metrics",
-      "quality hint: ablation",
-      "quality hint: collision",
       "arXiv preprint accepted by preference",
       "matched query: all:\"scenario generation\" AND all:\"autonomous driving\""
     ]
