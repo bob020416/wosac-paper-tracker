@@ -12,6 +12,7 @@
 ## Weekly updates
 
 <!-- WEEKLY_UPDATES_START -->
+- 2026-11-30: [weekly report](reports/2026-11-30.md)
 - 2026-11-23: [weekly report](reports/2026-11-23.md)
 - 2026-11-16: [weekly report](reports/2026-11-16.md)
 - 2026-11-09: [weekly report](reports/2026-11-09.md)
@@ -23,7 +24,6 @@
 - 2026-09-28: [weekly report](reports/2026-09-28.md)
 - 2026-09-21: [weekly report](reports/2026-09-21.md)
 - 2026-09-07: [weekly report](reports/2026-09-07.md)
-- 2026-08-31: [weekly report](reports/2026-08-31.md)
 <!-- WEEKLY_UPDATES_END -->
 
 ## Data
