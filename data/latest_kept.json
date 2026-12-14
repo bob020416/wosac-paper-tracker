@@ -220,11 +220,11 @@
   {
     "title": "CaFe: Causally Faithful Conditional Traffic Scenario Generation",
     "source": "arxiv",
-    "url": "https://arxiv.org/abs/2611.22855v1",
+    "url": "https://arxiv.org/abs/2611.22855v2",
     "published_at": "2026-11-17T14:35:52Z",
     "published": "2026-11-17",
     "authors": [
-      "Steven Yu Tung",
+      "Steven Yu Tung Wang",
       "Shubham Vaijanath Phoolari",
       "Christoph Lauer",
       "Abhinav Valada",
@@ -752,6 +752,47 @@
     ]
   },
   {
+    "title": "TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization",
+    "source": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09675v1",
+    "published_at": "2026-12-06T12:24:33Z",
+    "published": "2026-12-06",
+    "authors": [
+      "Shiyu Fang",
+      "Haotian Shi",
+      "Zirui Li",
+      "Qihang Huang",
+      "Zhan Chen",
+      "Yuhao Yang",
+      "Jie Sun",
+      "Peng Hang",
+      "Guoyang Qin",
+      "Chen Lv",
+      "Jian Sun"
+    ],
+    "abstract": "Multi-agent traffic simulation (MATS) transforms recorded driving data into interactive closed-loop environments, enabling scalable training and evaluation of autonomous driving systems. Recent methods increasingly adopt tokenized autoregressive generation for MATS, but two limitations still constrain simulation realism: a finite vocabulary optimized for average reconstruction error over-allocates capacity to frequent maneuvers and under-represents rare, safety-critical ones; and inter-agent attention based on Euclidean proximity misses coordination dependencies imposed by road topology. To address these limitations, we propose TopoKin, a unified framework that augments existing autoregressive simulators with two complementary refinements while preserving their backbone architectures and original next-token training objectives. First, the motion-vocabulary refinement redistributes vocabulary capacity from frequent low-error maneuvers toward rare high-error ones through symmetry augmentation, shape-based compression, and kinematic filtering. Second, the topology refinement replaces distance-based agent pairing with conflict-aware attention derived from downstream lane connectivity. By incorporating these two refinements, TopoKin achieves a 1.0% relative gain in the Realism Meta Metric (RMM) and a 10.4% reduction in minimum average displacement error (minADE) over SMART on the Waymo Open Motion Dataset, with a 19.4% reduction in the most challenging scenes. Ablation studies support the complementary benefits of the two refinements, while transfer to CATK and TrafficBots and zero-shot evaluation on four additional datasets provide further evidence of applicability across models and domains.",
+    "raw_topics": [
+      "traffic simulation",
+      "closed-loop",
+      "waymo",
+      "autonomous driving"
+    ],
+    "relevance_score": 15,
+    "quality_score": 7,
+    "keep": true,
+    "notes": [
+      "direct simulation keyword match",
+      "mentions Waymo",
+      "mentions closed-loop evaluation",
+      "quality hint: evaluation",
+      "quality hint: ablation",
+      "quality hint: dataset",
+      "quality hint: simulator",
+      "arXiv preprint accepted by preference",
+      "matched query: all:\"traffic simulation\" AND all:\"autonomous driving\""
+    ]
+  },
+  {
     "title": "TrajTok: Technical Report for 2025 Waymo Open Sim Agents Challenge",
     "source": "arxiv",
     "url": "https://arxiv.org/abs/2506.21618v1",
@@ -1012,40 +1053,6 @@
       "quality hint: benchmark",
       "quality hint: evaluation",
       "quality hint: collision",
-      "arXiv preprint accepted by preference",
-      "matched query: all:\"scenario generation\" AND all:\"autonomous driving\""
-    ]
-  },
-  {
-    "title": "One Diffusion Model, Two Roles: Guided Trajectory Planning and Safety-Critical Scenario Generation in Closed-Loop Simulation",
-    "source": "arxiv",
-    "url": "https://arxiv.org/abs/2609.04921v1",
-    "published_at": "2026-09-04T09:22:54Z",
-    "published": "2026-09-04",
-    "authors": [
-      "Arka Pal",
-      "Rajesh Kumar",
-      "Hannes Eriksson",
-      "Rémi Lacombe",
-      "Arvid Laveno Ling",
-      "Ankit Gupta",
-      "Maciej Wozniak"
-    ],
-    "abstract": "Diffusion probabilistic models can capture the multi-modal, interaction-rich distribution of joint future trajectories in driving scenes. We show that a single pretrained diffusion traffic model can serve two complementary roles in the autonomous driving development loop: as an ego motion planner, and as a controllable generator of safety-critical scenarios for stress-testing the planners. On the planning side, we introduce a Single-Stream Dual-Stream (SSDS) diffusion-transformer decoder that fuses scene context via joint attention rather than late cross-attention, improving closed-loop performance on nuPlan. We further propose Decoupled Annealing Posterior Sampling with Energy (DAPSE), a training-free guidance scheme that injects arbitrary energy functions at the clean-sample level, avoiding the first-order approximation errors while requiring no auxiliary networks. Beyond planning, we leverage the same diffusion model as a controllable scenario generator to create realistic long-tail driving interactions for closed-loop evaluation. Through inference-time guidance, selected agents are steered toward safety-critical behaviors, including aggressive cut-ins, lead-vehicle braking, and combined longitudinal-lateral interactions, while preserving realistic traffic behaviors. Evaluated in closed-loop nuPlan simulations with independent black-box planners, the generated scenarios expose failure modes that remain hidden under standard benchmarks. Although the SSDS-based planner achieves stronger nominal performance, it experiences larger degradation under these challenging scenarios, demonstrating that benchmark superiority does not necessarily translate to robustness. These results demonstrate that a single learned traffic prior can simultaneously improve motion planning and provide a realistic framework for systematic planner robustness evaluation.",
-    "raw_topics": [
-      "closed-loop",
-      "scenario generation",
-      "diffusion",
-      "autonomous driving"
-    ],
-    "relevance_score": 13,
-    "quality_score": 6,
-    "keep": true,
-    "notes": [
-      "mentions closed-loop evaluation",
-      "quality hint: benchmark",
-      "quality hint: evaluation",
-      "quality hint: code",
       "arXiv preprint accepted by preference",
       "matched query: all:\"scenario generation\" AND all:\"autonomous driving\""
     ]
